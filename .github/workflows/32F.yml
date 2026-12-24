@@ -27,7 +27,7 @@ jobs:
         id: pick_branch
         run: |
           if [[ "${{ inputs.ROM_URL }}" == *[Gg]lobal* ]]; then
-            echo "branch=3.5G" >> "$GITHUB_OUTPUT"
+            echo "branch=3.5GG" >> "$GITHUB_OUTPUT"
             echo "Target: Global (3.5G)"
           else
             echo "branch=3.5" >> "$GITHUB_OUTPUT"
